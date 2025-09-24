@@ -5,14 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script src= "{{ url_for('static', filename='js/script.js') }}"></script>
 </head>
 <body>
-    <h1>Input Nama</h1>
-
-    <input type="text" id="namaInput" placeholder="Masukkan nama">
-    <button onclick="tampilkanNama()">Tampilkan</button>
-
-    <p id="hasil"></p>
-    <script src= "{{ url_for('static', filename='js/script.js') }}"></script>
+<h1>Deepseek Chat</h1>
+  <div id="chat"></div>
+  <div id="input-area">
+    <input type="text" id="message" placeholder="Type a message...">
+    <button onclick="sendMessage()">Send</button>
+  </div>
 </body>
 </html>
